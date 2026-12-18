@@ -23,7 +23,7 @@
     "eslint-config-edx-es5": "^4.0.1",
     "eslint-plugin-jsx-a11y": "^6.5.1",
     "gulp": "4.0.0",
-    "gulp-karma": "0.0.1",
+    "gulp-karma": "0.0.5",
     "jasmine-core": "^2.8.0",
     "karma": "^0.13.0",
     "karma-chrome-launcher": "^0.2.0",
